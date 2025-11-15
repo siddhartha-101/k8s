@@ -1,0 +1,10 @@
+apiversion: v1
+kind: Pod
+metadata:
+  name: nginxp
+spec: 
+  containers:
+  - name: nginxp
+    image: nginx 
+    port:
+    - containerPort: 80
